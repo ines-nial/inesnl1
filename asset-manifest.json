@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/inesnl1/static/css/main.b1108f25.css",
+    "main.js": "/inesnl1/static/js/main.e6d2ea75.js",
+    "index.html": "/inesnl1/index.html",
+    "main.b1108f25.css.map": "/inesnl1/static/css/main.b1108f25.css.map",
+    "main.e6d2ea75.js.map": "/inesnl1/static/js/main.e6d2ea75.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b1108f25.css",
+    "static/js/main.e6d2ea75.js"
+  ]
+}
